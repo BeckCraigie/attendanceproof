@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Check Storage</title></head>
+<body>
+<h2>LocalStorage Check</h2>
+<pre id="output"></pre>
+<script>
+const key = "attendance_sessions_meta_v1";
+const data = localStorage.getItem(key);
+document.getElementById("output").textContent = 
+  "Key: " + key + "\n" +
+  "Data: " + (data || "(empty)") + "\n\n" +
+  "Parsed:\n" + JSON.stringify(data ? JSON.parse(data) : null, null, 2);
+</script>
+</body>
+</html>
